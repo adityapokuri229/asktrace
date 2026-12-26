@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="images/button-changelog.svg" alt="Changelog" height="46"></a>
+  <a href="CHANGELOG.md"><img src="images/changelog.svg" alt="Changelog" height="46"></a>
   &nbsp;
-  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
+  <a href="https://asktrace.app"><img src="images/try-free.svg" alt="Try Free" height="46"></a>
 </p>
 
 <br>
@@ -100,7 +100,7 @@ After that it's **₹49 for a month**, or **₹169 until your boards**, for one 
 
 <p align="center">
   <br>
-  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
+  <a href="https://asktrace.app"><img src="images/try-free.svg" alt="Try Free" height="46"></a>
 </p>
 
 <p align="center">
