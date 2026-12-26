@@ -1,97 +1,109 @@
 <p align="center">
-  <a href="https://asktrace.app"><img src="images/preview.png" alt="Trace: everything you need, in one place" width="820"></a>
-</p>
-
-<h1 align="center">Trace</h1>
-
-<p align="center">
-  Notes, past board questions, NCERT, Exemplar, tests and an AI tutor<br>
-  for CBSE Class 11 and 12, in one place.
+  <a href="https://asktrace.app"><img src="images/banner.svg" alt="Trace. Everything you need, in one place. Notes, PYQs, NCERT, Exemplar, tests and an AI tutor for CBSE Class 11 and 12." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://asktrace.app"><b>Open Trace</b></a> ·
-  <a href="CHANGELOG.md"><b>Changelog</b></a> ·
-  <a href="https://asktrace.app/privacy">Privacy</a> ·
-  <a href="mailto:aditya@asktrace.app">Contact</a>
+  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
+  &nbsp;
+  <a href="CHANGELOG.md"><img src="images/button-changelog.svg" alt="Changelog" height="46"></a>
 </p>
 
----
+<br>
 
-> **This repository is the public page for Trace.** The app's code and study content are in a private repository. Here you can see what Trace does and follow everything that changes.
+**Studying for boards usually takes five tabs:** a textbook, a notes PDF, old papers, a marking scheme, and a chatbot that has no idea what page you're on.
 
-## What it is
+**Trace is one.** Read the chapter with its board questions right beside it. Stuck? Ask. The tutor can already see your page.
 
-Studying for boards usually means a textbook, a notes PDF, a folder of old papers, a marking scheme and a chatbot that has no idea what page you are on. Trace puts them on one screen.
+<p align="center">
+  <a href="https://asktrace.app"><img src="images/demo.gif" alt="Trace in use: reading Electrochemistry, jumping to the Nernst equation, asking the tutor what n is, and opening the answer to a board question" width="100%"></a>
+</p>
 
-You open a chapter and read the notes. The board questions on that topic sit beside them. If you get stuck, the AI tutor already knows which section you are reading.
+<p align="center"><sub>The real app, open on Electrochemistry. <a href="https://asktrace.app">Try it yourself on the home page</a>, no account needed.</sub></p>
 
-![Trace on a laptop](images/home.png)
+<br>
 
-## In numbers
+<img src="images/numbers.svg" alt="13,823 questions, 5,537 past board questions, 104 chapters, 4 subjects" width="100%">
+
+<br>
+
+## Ask "what is n here?" and get the right n
+
+Physics and Chemistry use the same letters for different things. Trace's tutor reads the section you have open, so it answers for *your* page. Type, talk or send a photo.
+
+<img src="images/tutor.png" alt="The same question answered from the page the student has open" width="100%">
+
+<br>
+
+## See what the board really asks
+
+Five years of board questions, 2022 to 2026, sorted by topic, with CBSE's marking scheme and a worked answer. Repeats are merged, so you can see how often each one came back. NCERT and Exemplar questions sit in the same place.
+
+<img src="images/questions.png" alt="Board questions on refraction by a lens, by year, with filters for topic, marks and type" width="100%">
+
+<br>
+
+## Notes that fit the subject
+
+Maths exercises are split into question types. Physics diagrams sit next to their formulas. Chemistry shows what each test proves. English covers themes and poetic devices.
+
+<img src="images/notes.png" alt="Maths notes for Integrals, Exercise 7.2, split into question types" width="100%">
+
+<br>
+
+## And the rest
 
 | | |
-|---|---|
-| **Subjects** | Physics, Chemistry, Maths, English |
-| **Chapters** | 104 across Class 11 and 12 |
-| **Questions** | 13,823 |
-| **Past board questions** | 5,537 from the 2022 to 2026 papers (Class 12) |
-| **NCERT questions** | 3,974 |
-| **Exemplar questions** | 4,312 |
-| **Built in** | 667 commits, since 5 November 2026 |
+|:--|:--|
+| **Timed tests** | Board-pattern papers, chapter tests and MCQ drills for Class 12 |
+| **Your own marks** | Highlight, flag a doubt, add a note, save a question |
+| **Any device** | Works on phone, tablet and laptop, installs like an app, and opens where you stopped |
+| **For teachers** | Make a class, set work from real board questions and mark it (Beta) |
 
-<sub>Counted on 27 December 2026.</sub>
+<br>
 
-## What you can do
+## Built in 53 days
 
-### Read
-- Notes for every chapter, built on NCERT and organised by topic
-- Diagrams beside the formulas they explain, and reactions and structures drawn properly
-- Highlight, mark a doubt, and add your own notes
-- Pick up where you left off, on any device
+<a href="CHANGELOG.md"><img src="images/timeline.svg" alt="667 commits in 53 days, from 5 November to 27 December 2026" width="100%"></a>
 
-### Practise
-- Past board questions sorted by topic, with CBSE's marking scheme
-- How often each topic has been asked, so you know what to study first
-- NCERT and Exemplar questions with answers
-- Timed board-pattern papers, chapter tests and MCQ drills for Class 12
+Every day with a commit is written up in the **[changelog](CHANGELOG.md)**, including [how payments evolved](CHANGELOG.md#payments-at-a-glance) across three providers.
 
-![Past questions, NCERT and Exemplar](images/questions.png)
+<details>
+<summary><b>The hard part: turning CBSE papers into question cards</b></summary>
+<br>
 
-### Ask
-- A tutor that sees the section you are reading, so "what is n here?" just works
-- Ask by typing, speaking or sending a photo
-- Ask about any single question from its card
+CBSE papers are PDFs made for printing. Many are scans. Hindi and English share a file, tables and diagrams run across pages, QR codes land on top of text, and "either/or" questions hide two questions under one number.
 
-![The tutor knows which page you are on](images/tutor.png)
+Trace has its own tool for this. It finds where each question starts and ends, cuts it out exactly as printed, separates the choices, pairs it with its marking scheme and tags its chapter. Every past answer is then compared with CBSE's scheme.
+</details>
 
-### Teach (Beta)
-- Teachers can make a class, set work from real board questions and mark it
+<details>
+<summary><b>What it's made with</b></summary>
+<br>
 
-## On your phone
+| | |
+|:--|:--|
+| **App** | Next.js, React, TypeScript |
+| **Hosting** | Cloudflare Workers |
+| **Data** | PostgreSQL, with vector search for the tutor |
+| **Formulas and structures** | KaTeX, SmilesDrawer |
+| **Paper processing** | Python, PyMuPDF, Tesseract |
+| **Payments** | Cashfree |
 
-Trace runs in the browser and can be installed as an app.
+The code and study content are in a private repository. This one is Trace's public page.
+</details>
 
-<p align="center"><img src="images/phone.png" alt="Trace on a phone" width="300"></p>
+<br>
 
-## How it is built
+## Start with two free chapters in every subject
 
-| Part | Built with |
-|---|---|
-| App | Next.js, React, TypeScript |
-| Hosting | Cloudflare Workers |
-| Data | PostgreSQL, with vector search for the tutor |
-| Maths and chemistry | KaTeX for formulas, SmilesDrawer for structures |
-| Past papers | A custom Python tool that turns whole CBSE papers into single question cards |
+After that it's **₹49 for a month**, or **₹169 until your boards**, for one class.
 
-One of the hardest parts was the past papers. They come as PDFs with two languages, scanned pages, tables, diagrams, QR codes and either/or questions, and no two years look the same. The goal was one clean card per question, matched to its marking scheme. You can follow it in the [changelog](CHANGELOG.md), mostly from 10 to 17 November.
+<p align="center">
+  <br>
+  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
+</p>
 
-## Try it
-
-Two full chapters in every subject are free at **[asktrace.app](https://asktrace.app)**.
-
-## Contact
-
-Built by [Aditya Pokuri](https://github.com/adityapokuri229). Feedback and ideas: [aditya@asktrace.app](mailto:aditya@asktrace.app)
-
-<sub>Trace is an independent project. It is not affiliated with or endorsed by CBSE or NCERT.</sub>
+<p align="center">
+  Made by <a href="https://github.com/adityapokuri229">Aditya Pokuri</a> · <a href="mailto:aditya@asktrace.app">aditya@asktrace.app</a><br>
+  <sub>Trace is independent, and is not affiliated with or endorsed by CBSE or NCERT.</sub>
+</p>

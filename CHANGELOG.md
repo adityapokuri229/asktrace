@@ -1,426 +1,753 @@
 # Changelog
 
-Everything that has changed in Trace since the first day, newest first.
+All notable changes to [Trace](https://asktrace.app), newest first. This log covers the 667 commits made in the private code repository between 5 November and 27 December 2026. Related commits are described together.
 
-It covers all 667 commits in the private code repository. Small commits on the same thing are written up together, and each day shows how many went into it. Internal work is summed up as "Behind the scenes".
+## Payments at a glance
+
+| Date | Change |
+|---|---|
+| [17 November](#17-november-plans-and-payments) | Free and paid plans launch. Dodo Payments is the first provider, replaced the same day by Razorpay. |
+| [18 November](#18-november-refer--earn-and-plan-upgrades) | Refer & Earn, and upgrades that charge only the difference. |
+| [20 November](#20-november-payments-move-to-cashfree) | Payments move from Razorpay to Cashfree. |
+| [21 November](#21-november-ncert-and-exemplar-questions) | Partner programme, and codes at checkout. |
+| [28 November](#28-november-free-trial) | Free trial of the full app. |
+| [29 November](#29-november-pricing-update) | The plan until the board exams is reduced from ₹199 to ₹169. |
+| [2 December](#2-december-payment-reliability-and-chemistry-notes) | Single-step payment records, exact refunds and protection from duplicate charges. |
+| [12 December](#12-december-class-11-launch) | Separate Class 11 plans. |
+| [13 December](#13-december-discount-codes-and-small-screens) | Discount codes. |
 
 ## December 2026
 
 251 commits
 
-### 27 December
+### 27 December: Landing page refinements and link previews
 
 <sub>2 commits</sub>
 
-- **Landing page:** a Try Free button, a clearer Live Demo button and a shorter opening. On phones, the page now moves down to the demo by itself.
-- **Demo:** working page zoom, pictures that open inside the demo, and smooth jumps between topics.
-- **Notes:** a cleaner Daniell cell diagram in Electrochemistry.
-- **Sharing:** new preview picture, title and description, now on subject and chapter links too.
+**Added**
 
-### 26 December
+- Link previews for the site, every subject and every chapter, with a new image, title and description.
+- Page zoom inside the landing page demo, matching the zoom in the app.
+
+**Improved**
+
+- Shortened the landing page opening. On phones, the page now moves to the demo when the opening ends.
+- Introduced a "Try Free" button for new visitors and a more prominent "Live Demo" button.
+
+**Fixed**
+
+- Corrected page jumps when switching topics in the demo.
+- Re-cropped the Daniell cell diagram in Electrochemistry.
+
+### 26 December: Faster releases
 
 <sub>5 commits</sub>
 
-- **Landing page:** the app now demonstrates itself on the first screen, with previous and next controls in the Live Demo.
-- **Landing page:** headline position and wording refined over several rounds.
-- **Faster releases:** study content and the app are now released separately, so updates go out more quickly.
+**Improved**
 
-### 25 December
+- The landing page demo now presents the app automatically, with previous and next controls.
+- Refined the headline, wording and buttons.
+
+**Engineering**
+
+- Separated study content from the application, so each can be released independently.
+- Moved application builds to an automated pipeline.
+
+### 25 December: New landing page
 
 <sub>1 commit</sub>
 
-- **New landing page:** Trace itself is on the first screen, with real chapters to open and a demo that plays by itself.
+**Added**
 
-### 24 December
+- A redesigned landing page that places the working app on the first screen, with real chapters to open and a self-running demo.
+
+### 24 December: Question bank completeness
 
 <sub>1 commit</sub>
 
-- **Question bank:** 354 missing NCERT and Exemplar questions added, with a check that stops gaps from being published again.
+**Added**
 
-### 20 December
+- 354 NCERT and Exemplar questions that were missing from the question bank.
+
+**Engineering**
+
+- A publishing check that stops a release if question numbers from the book are missing.
+
+### 20 December: Notes and saving
 
 <sub>4 commits</sub>
 
-- **Notes:** exact links from the contents list, centred formula tables and more readable worked solutions.
-- **Notes:** exercise questions can be saved straight from the notes, and saving is instant.
-- **AI tutor:** asks which topic you mean when a question is unclear.
-- **Fixes:** buttons in the notes respond everywhere again, and Keep Handy shows one formula per line.
-- **Behind the scenes:** more reliable releases.
+**Added**
 
-### 19 December
+- Exercise questions can be saved directly from the notes.
+
+**Improved**
+
+- Contents links open the exact heading, formula tables are centred and worked solutions are easier to read.
+- The AI tutor asks which topic is meant when a question is ambiguous.
+
+**Fixed**
+
+- Restored buttons in the notes that did not respond to clicks.
+
+**Engineering**
+
+- Automatic retries for releases.
+
+### 19 December: Reader zoom
 
 <sub>3 commits</sub>
 
-- **Reader:** whole-page zoom with pinch, keyboard or small − and + buttons in the corner of the notes.
-- **Notes:** Quick Revision sits neatly in the contents, tables show maths at full size, and integrals get a row each.
+**Added**
 
-### 15 December
+- Whole-page zoom in the reader, by pinch, keyboard or on-screen controls.
+
+**Improved**
+
+- Quick Revision is nested in the contents, tables show maths at full size and integrals have one row each.
+
+### 15 December: Account and reporting tools
 
 <sub>19 commits</sub>
 
-- **Phones:** clearer layouts across account and management pages.
-- **Plans:** the plan you bought always shows first, with its end date.
-- **Design:** first landing page mock-up and a square app icon.
-- **Behind the scenes:** internal reporting and management tools.
+**Added**
 
-### 14 December
+- A read-only reporting connection for the owner, covering payments, subscriptions and sign-ups.
+
+**Improved**
+
+- Management pages adapted for phones.
+- A purchased plan now takes priority over other access, with its end date shown.
+
+**Engineering**
+
+- First design mock-up of the new landing page, and a square app icon.
+
+### 14 December: Payment confirmation and terms
 
 <sub>4 commits</sub>
 
-- **Chemistry:** bonds in drawn structures now meet the atoms exactly, in notes and in AI answers.
-- **Terms:** clearer wording on accuracy, plans and refunds for Class 11 and 12.
-- **Payments:** confirmation keeps checking when a payment takes longer to come through.
+**Plans and payments**
 
-### 13 December
+- Payment confirmation now retries while Cashfree finalises a transaction, and supports Class 11 orders.
+- Terms and refund policy updated for Class 11 and 12, with one class per plan.
+
+**Improved**
+
+- Terms now include a section on the accuracy of content and AI answers.
+
+**Fixed**
+
+- Bond lines in chemical structures now meet their atoms exactly.
+
+### 13 December: Discount codes and small screens
 
 <sub>18 commits</sub>
 
-- **Class 11:** a compact Open All button in the questions panel.
-- **Phones and tablets:** better fit on very small phones, landscape tablets and short laptops.
-- **Home:** the class badge sits beside the logo, and switching class no longer flashes a message.
-- **Plans:** support for discount codes.
-- **Settings:** support and feedback links are easier to find.
-- **Behind the scenes:** internal management tools.
+**Added**
 
-### 12 December
+- An "Open All" control in the Class 11 questions panel.
+
+**Plans and payments**
+
+- Discount codes, with a percentage off, an end date and the option to limit a code to one class or plan.
+- Revenue reporting separated by class, with a dedicated payments section in the management area.
+
+**Improved**
+
+- Improved layouts for small phones, landscape tablets and short laptops.
+
+**Fixed**
+
+- Removed a session message that appeared briefly when switching class.
+
+### 12 December: Class 11 launch
 
 <sub>41 commits</sub>
 
-- **Class 11 is live:** notes, NCERT and Exemplar questions with answers, and the AI tutor for Physics, Chemistry, Maths and English.
-- **Class 11:** home, saved questions, statistics and menus follow the class you are studying, kept apart from Class 12.
-- **Class 11:** NCERT back exercises beside the notes, with Ask AI on each question.
-- **Class switch:** move between Class 11 and 12 from Settings, and the choice sticks across tabs.
-- **Diagrams:** 596 Class 11 note figures and all 164 question figures checked, with loose crops tightened.
-- **Answers:** flagged Class 11 answers in Physics, Chemistry and Maths checked again, with differences from the book's key noted.
-- **Notes:** domains and ranges as a table, long formulas on their own line, and long example titles split into a label and a question.
-- **Dark mode:** question figures blend into the page with no white box.
-- **Design:** new chapter drawings for Class 11, simpler chapter tiles and shorter page subtitles.
-- **Behind the scenes:** figure tools, documentation and management pages.
+**Added**
 
-### 11 December
+- Class 11 for Physics, Chemistry, Maths and English: notes, NCERT and Exemplar questions with answers, and the AI tutor.
+- Switching between Class 11 and Class 12, with separate saved questions, statistics and reading position.
+- NCERT back exercises beside the Class 11 notes.
+
+**Plans and payments**
+
+- Class 11 plans, sold separately from Class 12 and identified separately on each order.
+
+**Improved**
+
+- Reviewed 596 figures in the Class 11 notes and all 164 question figures, and corrected loose crops.
+- Rechecked flagged Class 11 answers and recorded where the book's own key appears to be wrong.
+- Question figures now follow the dark theme.
+
+**Fixed**
+
+- The chosen class now persists across tabs and after sign-in.
+
+### 11 December: Class 11 preparation
 
 <sub>27 commits</sub>
 
-- **Class 11:** remaining Chemistry notes finished, completing the notes for all 48 chapters.
-- **Class 11:** 2,430 textbook and Exemplar questions prepared with worked answers.
-- **Class 11:** class choice at sign-up, chapters grouped by CBSE unit with marks, and two free chapters in every subject.
-- **Notes:** formula lists as stacked lines, and exercise prerequisites under Keep Handy.
-- **AI tutor:** answers point to the notes you are reading.
-- **Home:** your name shows at once when the page opens.
-- **Teachers:** the Teacher page is marked as Beta.
-- **Behind the scenes:** preparing the Class 11 launch, release safeguards and management pages.
+**Added**
 
-### 10 December
+- The remaining Class 11 Chemistry notes, completing all 48 chapters.
+- 2,430 Class 11 textbook and Exemplar questions with worked answers.
+- Class selection at sign-up, and chapters grouped by CBSE unit with marks.
+
+**Plans and payments**
+
+- Support for a separate paid period per class, with one shared free trial.
+
+**Improved**
+
+- Formula lists are stacked line by line, with prerequisites listed under "Keep Handy".
+
+**Engineering**
+
+- Release safeguards that kept Class 11 private until launch.
+
+### 10 December: Class 11 notes
 
 <sub>23 commits</sub>
 
-- **Class 11 notes:** Physics units 1 to 14, Maths units 1 to 14, all of English (Hornbill and Snapshots) and the first Chemistry unit.
-- **Teachers:** a profile page, a clearer Send button when setting a test, and an easy way in from the student side.
-- **Behind the scenes:** notes tools for more than one class, code merges and management pages.
+**Added**
 
-### 9 December
+- Class 11 notes for Physics, Maths and English, and the first Chemistry unit.
+- A profile page for teachers.
+
+**Plans and payments**
+
+- A total revenue figure in the management area.
+
+**Improved**
+
+- The test builder now states what is missing before a test can be sent.
+
+**Engineering**
+
+- Extended the notes pipeline to support more than one class.
+
+### 9 December: Teacher Connect redesign
 
 <sub>44 commits</sub>
 
-- **Teachers:** a new home with tabs for tests, students and batches, and a class code to share.
-- **Teachers:** a three-step test builder with a question picker by chapter and topic, and a clear view of who each test went to.
-- **Teachers:** results by status and batch, room for photos of a whole answer sheet, and buttons that show what they are doing.
-- **Teachers:** tables become cards on phones, with Trace's own menus and controls throughout.
-- **Tests:** setup uses wide screens better, with a summary panel beside the steps.
-- **Home on phones:** Questions and Practice as two wide buttons, with bigger and simpler subject tiles.
-- **English:** 23 questions from chapters no longer in the syllabus removed.
-- **Trial:** new accounts get a one-day trial.
-- **Behind the scenes:** code merges, internal demos and changelog upkeep.
+**Added**
 
-### 8 December
+- A new teacher home with tests, students and batches, and a class code to share.
+- A three-step test builder with a question picker organised by chapter and topic.
+- Photo upload for complete answer sheets.
+
+**Plans and payments**
+
+- The free trial for new accounts changed from three days to one.
+
+**Improved**
+
+- Results are grouped by status and batch, and tables become cards on phones.
+- Simplified the phone home page, with larger subject tiles.
+
+**Fixed**
+
+- Removed 23 English questions from chapters no longer in the syllabus.
+
+### 8 December: Teacher Connect
 
 <sub>21 commits</sub>
 
-- **Teacher Connect:** teachers create a class, share a code, set homework and classwork from real board questions, and mark it.
-- **Teacher Connect:** photo answers, different answer modes, live classwork, deadlines, batches, and several subjects or classes per student.
-- **Instant updates:** notices arrive live, without reloading.
-- **Reliability:** pages recover by themselves after an update.
-- **Home on phones:** a one-row top bar with a menu, and a roomier layout.
-- **Notes:** poem stanzas set as verse, and bold text can contain italics.
-- **Tests:** setup in clear steps with a chapter checklist.
-- **Behind the scenes:** performance, stability and local testing tools.
+**Added**
 
-### 7 December
+- Teacher Connect: teachers create a class, set homework and classwork from board questions, and mark the work.
+- Photo answers, live classwork, deadlines, batches and approval of join requests.
+- Live notifications that arrive without a page reload.
+
+**Improved**
+
+- A one-row top bar and a clearer layout on phones.
+- Poems are set as verse, and test setup follows clear steps.
+
+**Engineering**
+
+- Automatic recovery when a page is open during a release.
+- Moved to a higher hosting tier, with request limits applied consistently.
+
+### 7 December: Reading position across devices
 
 <sub>3 commits</sub>
 
-- **Reader:** pick up at the same spot on another device, and resize panels on tablets.
-- **Questions panel:** exercises keep showing the questions of the topic they belong to.
+**Added**
 
-### 6 December
+- Reading position now carries over between devices.
+
+**Improved**
+
+- Panels can be resized on tablets.
+
+**Fixed**
+
+- Exercises now keep the questions of the topic they belong to.
+
+### 6 December: Sign-up and contents
 
 <sub>3 commits</sub>
 
-- **Sign-up:** smoother first visit.
-- **Contents:** exercises appear as a quiet row under their section.
+**Improved**
 
-### 3 December
+- Exercises appear beneath their section in the contents.
+
+**Fixed**
+
+- Corrected referral codes entered during sign-up, and duplicate messages on a first visit.
+
+### 3 December: Mobile refinements
 
 <sub>5 commits</sub>
 
-- **Phones:** the plans pop-up scrolls as one piece, and the larger-screen tip appears less often.
-- **Questions:** options line by line, with long formulas kept inside the card.
-- **Behind the scenes:** internal demo work.
+**Plans and payments**
 
-### 2 December
+- The plans window now scrolls as a single page on phones.
+
+**Improved**
+
+- Question options are listed line by line, and long formulas stay inside the card.
+
+**Engineering**
+
+- Built an internal demonstration environment.
+
+### 2 December: Payment reliability and chemistry notes
 
 <sub>21 commits</sub>
 
-- **Chemistry notes:** branched structures drawn as in NCERT, full mechanism pictures, and better wrapping of tables, units and reactions.
-- **Notes:** text uses the full width of the pane, and the reader resumes at the right heading.
-- **Search:** formulas in results are readable.
-- **Practice:** each marks section has its own Show More, with true totals for every group.
-- **AI tutor:** stays on studies and names only the subjects Trace has. Voice input improved.
-- **Home on phones:** scrolling works with a subject open, and tiles stay put.
-- **Plans and terms:** wording brought up to date, and payments made more dependable.
-- **Behind the scenes:** a question review tool and management pages.
+**Added**
 
-### 1 December
+- Branched chemical structures and complete reaction mechanisms in the Chemistry notes.
+
+**Plans and payments**
+
+- A payment and the access it buys are now recorded in a single step.
+- Refunds remove exactly the period that was paid for.
+- Each plan has one open order at a time, which prevents duplicate charges.
+- Updated the wording of plans and trial terms.
+
+**Improved**
+
+- Practice shows accurate totals, with separate paging for each marks section.
+- Improved voice input, search results and the use of width in the notes.
+
+**Fixed**
+
+- The home page scrolls correctly on phones while a subject is open.
+
+**Engineering**
+
+- An internal tool for reviewing every published question.
+
+### 1 December: Statistics and formulas
 
 <sub>6 commits</sub>
 
-- **Statistics:** shows your actual daily question limit.
-- **Formulas:** short formulas no longer show a scroll bar.
-- **Behind the scenes:** question review sheets and technical documentation.
+**Fixed**
+
+- Statistics now show the correct daily question limit for each plan.
+- Removed unnecessary scroll bars from short formulas.
+
+**Engineering**
+
+- Printable review sheets for NCERT and Exemplar questions.
 
 ## November 2026
 
 416 commits
 
-### 30 November
+### 30 November: Past-question quality
 
 <sub>14 commits</sub>
 
-- **Past questions:** 518 repeated questions merged into one card each, showing how often each was asked.
-- **Past questions:** crops now include figures printed below the question, and cut-off edges repaired.
-- **AI tutor:** stays on the section you are reading, remembers more of the conversation and retries when a reply fails.
-- **Pop-ups:** never more than one in a visit.
-- **Behind the scenes:** a full log of question fixes, documentation and management pages.
+**Improved**
 
-### 29 November
+- Merged 518 repeated past questions into single cards that show how often each was asked.
+- The AI tutor keeps to the section being read, remembers more of the conversation and retries failed replies.
+- Limited pop-ups to one per visit.
+
+**Fixed**
+
+- Question crops now include figures printed below the text, and cut-off edges were repaired.
+
+**Engineering**
+
+- Documented every correction made to the past-question data.
+
+### 29 November: Pricing update
 
 <sub>16 commits</sub>
 
-- **Past questions:** 69 more repeats merged, and Assertion–Reason choices match each year's paper.
-- **Annotations:** a calmer look for your highlights.
-- **Plans:** pricing updated.
-- **Behind the scenes:** a detailed map of how the system fits together.
+**Plans and payments**
 
-### 28 November
+- Reduced the plan that runs until the board exams from ₹199 to ₹169. The monthly plan stayed at ₹49.
+
+**Improved**
+
+- Merged a further 69 repeated past questions.
+- Assertion–Reason options now match the wording of each year's paper.
+- Restyled annotations.
+
+**Engineering**
+
+- Produced a complete architecture map of the system.
+
+### 28 November: Free trial
 
 <sub>23 commits</sub>
 
-- **Free trial:** every new account can try the full app.
-- **Saved questions:** filter by chapter and by several sources or tags at once.
-- **Ask AI:** now on NCERT and Exemplar questions too.
-- **Notes:** an explanation under each reaction in two organic chemistry chapters, and long chapters open faster.
-- **Contents:** highlights where you are, even in chapters without numbered headings.
-- **Formulas:** maths shows properly in topic names, and only formulas that are really too wide scroll.
-- **Phones:** menu fixes, a home page that fits one screen, and your reading spot kept when you come back.
-- **Behind the scenes:** repository tidying and management pages.
+**Added**
 
-### 27 November
+- Ask AI on NCERT and Exemplar questions.
+- Filters for saved questions by chapter, source and tag.
+
+**Plans and payments**
+
+- Introduced a three-day free trial of the full app for new accounts and existing accounts that had not paid.
+- Settings show when a trial or plan ends.
+
+**Improved**
+
+- Added an explanation below each reaction in two organic chemistry chapters.
+- Long chapters open progressively, and the contents list follows the reading position.
+
+**Fixed**
+
+- Corrected phone navigation, formula display in headings and returning to the last position.
+
+### 27 November: Reader performance
 
 <sub>4 commits</sub>
 
-- **Reader:** a round of fixes to formulas, menus, options, Did You Know boxes and remembered tabs.
-- **Speed:** long chapters such as Integrals scroll much more smoothly.
-- **Contents:** stray number-only headings removed.
+**Improved**
 
-### 26 November
+- Faster scrolling in formula-heavy chapters such as Integrals.
+
+**Fixed**
+
+- Corrected formula display, stacked options, menus and remembered tabs in the reader.
+
+### 26 November: Hosting region
 
 <sub>2 commits</sub>
 
-- **Speed:** servers moved closer to students in India, with lighter background activity.
+**Engineering**
 
-### 25 November
+- Moved application servers to Mumbai, closer to students and the database.
+- Reduced background activity.
+
+### 25 November: Account handling
 
 <sub>5 commits</sub>
 
-- **Accounts:** clearer handling when someone deletes an account and returns.
-- **Behind the scenes:** partner and account management.
+**Improved**
 
-### 24 November
+- Clearer handling of account deletion and returning users.
+
+**Engineering**
+
+- Improvements to partner and account management.
+
+### 24 November: Public chapter pages
 
 <sub>13 commits</sub>
 
-- **Public pages:** a page for every subject and chapter, with topics, board statistics and sample answers.
-- **Formulas:** repairs across NCERT and Exemplar answers, ending with no display errors.
-- **Accounts:** a plan is used on one device at a time, and you can switch devices without being signed out.
-- **Search engines:** one main address and a complete sitemap.
-- **Behind the scenes:** content protection, faster builds and usage statistics.
+**Added**
 
-### 23 November
+- Public pages for every subject and chapter, with topics, board statistics and sample answers.
+
+**Improved**
+
+- Each account is active on one device at a time, and can move between devices without signing out.
+
+**Fixed**
+
+- Repaired formulas across NCERT and Exemplar answers, ending with no rendering errors.
+
+**Engineering**
+
+- Strengthened content protection, reduced build time and consolidated site addresses for search engines.
+
+### 23 November: Feedback
 
 <sub>10 commits</sub>
 
-- **Feedback:** a permanent Feedback button, with gentle reminders.
-- **Notes:** long chapters scroll smoothly, and exercise boxes are tidier.
-- **Landing page:** covers NCERT, Exemplar and every subject.
-- **Phones:** pop-up sheets and badges fit small screens.
-- **Behind the scenes:** printable review sheets for each subject and data tidying.
+**Added**
 
-### 22 November
+- A permanent feedback button.
+
+**Improved**
+
+- The landing page now covers NCERT, Exemplar and every subject.
+- Smoother scrolling in long notes.
+
+**Fixed**
+
+- Corrected pop-up sheets and badges on small phones.
+
+**Engineering**
+
+- Printable review sheets of past questions for each subject.
+
+### 22 November: Questions tab refinements
 
 <sub>16 commits</sub>
 
-- **Questions:** figures for textbook questions cropped from the page and fitted to each drawing.
-- **Questions:** save, mark as done and answer MCQs on NCERT and Exemplar questions.
-- **Saved:** filter by type, subject and tag in one panel.
-- **Naming:** the PYQs tab became Questions, now that it holds much more than past papers.
-- **Phones:** tapping a text box no longer zooms the page.
-- **Behind the scenes:** figure checks and release fixes.
+**Added**
 
-### 21 November
+- Saving, completion ticks and answerable MCQs for NCERT and Exemplar questions.
+- Saved questions can be filtered by type, subject and tag.
+
+**Improved**
+
+- Renamed "PYQs" to "Questions" to reflect its wider content.
+- Fitted every textbook figure to its drawing.
+
+**Fixed**
+
+- Prevented unwanted zoom when typing on phones.
+
+### 21 November: NCERT and Exemplar questions
 
 <sub>38 commits</sub>
 
-- **Questions tab:** 2,796 NCERT and Exemplar questions added with answers. Where our answer differs from NCERT's key, the key is shown too.
-- **Chemistry:** structures and organic reactions are drawn inside answers.
-- **Partners:** a partner programme with its own dashboard and terms.
-- **Checkout:** a box for referral codes.
-- **Security:** a full review of sign-in, limits and payments, with improvements made.
-- **Behind the scenes:** content preparation tools and quicker releases.
+**Added**
 
-### 20 November
+- 2,796 NCERT and Exemplar questions with answers. Where an answer differs from NCERT's key, both are shown.
+- Drawn chemical structures and organic reactions in answers.
+
+**Plans and payments**
+
+- A partner programme with reduced student pricing, a partner dashboard, payouts and published terms.
+- A field for referral and partner codes at checkout.
+- The referral reward returned to ₹49 for every three paid sign-ups.
+- Prevented duplicate charges for students who already hold the longer plan.
+
+**Engineering**
+
+- Completed a security and functionality review, and applied its recommendations.
+
+### 20 November: Payments move to Cashfree
 
 <sub>16 commits</sub>
 
-- **Plans:** a cleaner plans sheet on phones, shown less often.
-- **Payments:** moved to a new payment provider, with confirmation after paying in a UPI app.
-- **Home:** a statistics shortcut in the top bar.
-- **AI tutor:** choose between the camera and an upload on phones.
-- **Behind the scenes:** account management.
+**Added**
 
-### 19 November
+- Camera or upload choice when sending a photo to the AI tutor on phones.
+- A statistics shortcut on the home page.
+
+**Plans and payments**
+
+- Migrated payments from Razorpay to Cashfree, covering orders, checkout, server-side verification and signed payment notifications.
+- Payments made in a UPI app are now confirmed on returning to any page.
+- Redesigned the plans window for phones and reduced how often it appears.
+- Adjusted the referral reward to ₹39 for every three paid sign-ups.
+
+### 19 November: English questions and payment receipt
 
 <sub>13 commits</sub>
 
-- **English:** questions with choices split into their own cards, each with its own marks, marking scheme and answer.
-- **Physics and Maths:** 17 more either/or questions split.
-- **Payments:** a thank-you page after paying on phones.
-- **Accuracy:** question counts are now always taken from the data itself.
-- **Behind the scenes:** management pages and changelog upkeep.
+**Plans and payments**
 
-### 18 November
+- A thank-you page after payment on phones.
+
+**Improved**
+
+- Split English questions with internal choices into separate cards, each with its own marks, scheme and answer.
+- Split a further 17 either/or questions in Physics and Maths.
+
+**Engineering**
+
+- Question counts are now generated from the data at every release.
+
+### 18 November: Refer & Earn and plan upgrades
 
 <sub>29 commits</sub>
 
-- **Refer & Earn:** invite friends and earn when they join.
-- **Speed:** faster navigation, with answers loaded only when needed.
-- **Plans:** upgrade from a month to the full plan by paying the difference.
-- **Free plan:** free chapters are clearly marked, and Continue for Free is on every pop-up.
-- **Home:** the latest notice appears when you arrive.
-- **Landing page:** scales properly on small laptops.
-- **Behind the scenes:** visitor statistics and payment handling.
+**Plans and payments**
 
-### 17 November
+- Refer & Earn: ₹49 for every three referred students who buy a plan.
+- Students on the monthly plan can upgrade by paying the difference.
+- Monthly payments count towards the longer plan, and four monthly payments complete it.
+- Access opens immediately after payment, and an unfinished order is reused instead of creating another.
+- Free chapters are clearly labelled, with "Continue for Free" on every upgrade window.
+
+**Improved**
+
+- Faster navigation, with answers loaded only when opened.
+- The landing page scales correctly on small laptops.
+
+**Engineering**
+
+- Anonymous visitor statistics.
+
+### 17 November: Plans and payments
 
 <sub>61 commits</sub>
 
-- **Plans:** free and paid plans, with two chapters free in every subject, plus privacy, terms and refund pages.
-- **Install Trace:** add it to your phone or computer as an app that reopens where you left off.
-- **Past questions:** 109 Maths questions repaired after a check by eye, and topics checked again in Chemistry, Physics and Maths.
-- **Tests:** save questions during a test, with a Marked Done tab in Saved.
-- **Notifications:** a bell for updates.
-- **Sign-in:** log out works reliably everywhere, and sign-in cards fit phones.
-- **Practice:** Trace's own menus for filters, and a Practice button in the reader.
-- **Payments:** more reliable confirmation, even if the tab was closed.
-- **Site:** clearer titles and descriptions, and a landing page that lists every feature.
-- **Behind the scenes:** note drafts, topic-checking tools, documentation and upkeep.
+**Added**
 
-### 16 November
+- Trace can be installed as an app on phones and computers.
+- Notifications, and saving questions during a test.
+
+**Plans and payments**
+
+- Launched free and paid plans. The free plan includes two complete chapters in every subject.
+- Integrated Dodo Payments as the first checkout provider.
+- Replaced Dodo Payments with Razorpay Standard Checkout, supporting UPI, cards, net banking and wallets.
+- Added payment notifications from Razorpay, so access opens even if the browser is closed after paying.
+- Added an upgrade from the monthly plan that charges only the difference.
+- Published the privacy policy, terms of use and refund policy.
+
+**Improved**
+
+- Repaired 109 Maths questions after a visual review, and rechecked topics in Chemistry, Physics and Maths.
+
+**Fixed**
+
+- Signing out now works reliably across the whole site.
+
+### 16 November: Tests and annotations
 
 <sub>8 commits</sub>
 
-- **Tests:** full board-pattern papers, chapter tests and MCQ drills, all timed, with self-marking and saved scores.
-- **Annotations:** highlight, mark as Important or Doubt, and add your own notes.
-- **Questions:** clickable MCQ options, and saved questions with tags and notes.
-- **Layout:** made for phones and tablets, with one side panel at a time.
-- **Past questions:** clipped crops repaired and shown at one print size.
-- **Chapters:** board marks shown on every chapter page.
-- **Behind the scenes:** management pages and sign-in fixes.
+**Added**
 
-### 15 November
+- Timed board-pattern papers, chapter tests and MCQ drills, with self-marking and saved scores.
+- Highlights, "Important" and "Doubt" marks, and personal notes.
+- Answerable MCQs and saved questions with tags.
+- Board marks on every chapter page.
+
+**Improved**
+
+- Dedicated layouts for phones and tablets.
+
+**Fixed**
+
+- Repaired clipped question images and standardised their print size.
+
+### 15 November: Limited testing
 
 <sub>3 commits</sub>
 
-- **Testing:** back to a small group of invited testers, with smoother sign-up.
-- **Behind the scenes:** tester management.
+**Improved**
 
-### 13 November
+- Returned to invited testers while sign-up was refined.
+
+**Fixed**
+
+- Corrected a repeated details form during sign-up.
+
+### 13 November: Past questions in every subject
 
 <sub>58 commits</sub>
 
-- **Past questions in every subject:** Physics (1,579), Maths (1,723) and English joined Chemistry, with marking schemes and worked answers.
-- **Accuracy:** every past answer compared with CBSE's marking scheme, and rewritten where they disagreed.
-- **Home:** each subject offers Study or past questions, and shows its counts.
-- **Chemistry:** chapters grouped into Physical, Inorganic and Organic.
-- **Progress:** tick off every past question you finish, synced to your account.
-- **Practice:** a redesign was tried and then rolled back.
-- **Behind the scenes:** most of the day went into the tool that turns full CBSE papers into single question cards: columns, headings, page breaks, diagrams, either/or questions and marking schemes. Also content protection, file organisation and documentation.
+**Added**
 
-### 12 November
+- Past board questions for Physics (1,579), Maths (1,723) and English, with marking schemes and worked answers.
+- Completion ticks on past questions, synchronised to the account.
+
+**Improved**
+
+- Compared every past answer with CBSE's marking scheme and rewrote those that disagreed.
+- Grouped Chemistry chapters into Physical, Inorganic and Organic.
+- Trialled a redesigned Practice page, then restored the earlier version.
+
+**Engineering**
+
+- Built a custom tool that converts complete CBSE papers into individual questions, handling two languages, scanned pages, tables, diagrams, internal choices and marking schemes.
+- Added content protection and usage limits.
+
+### 12 November: All four subjects and asktrace.app
 
 <sub>31 commits</sub>
 
-- **Every subject:** Class 12 notes for Physics (14 chapters), Maths (13) and English (19), joining Chemistry.
-- **One tutor for everything:** ask from the home page, and it finds the right subject and chapter.
-- **New home:** Trace moved to asktrace.app, on faster infrastructure.
-- **Your account:** reading spot, chats and highlights are saved, with new Progress and Settings pages.
-- **Notes:** figures open larger when clicked, and exercises became question cards with solutions tucked away.
-- **Past questions:** 490 checked fixes applied to Chemistry.
-- **Design:** a drawing for every chapter, a loading screen and small motion touches.
-- **Behind the scenes:** the move to new servers, the first version of the paper-cutting tool and sign-in fixes.
+**Added**
 
-### 11 November
+- Class 12 notes for Physics (14 chapters), Maths (13) and English (19).
+- One AI tutor across all subjects, available from the home page.
+- Progress and Settings pages, with reading position, chats and highlights saved to the account.
+
+**Improved**
+
+- Figures open at a larger size, and exercises became question cards with solutions.
+- Applied 490 verified corrections to Chemistry past questions.
+
+**Engineering**
+
+- Moved from Vercel and Render to Cloudflare, and launched asktrace.app.
+
+### 11 November: Chemistry corrections
 
 <sub>11 commits</sub>
 
-- **Past questions:** Chemistry cards corrected one by one, across more than forty batches.
+**Improved**
 
-### 10 November
+- Corrected Chemistry question cards individually, across more than forty review batches.
+
+### 10 November: Question clean-up
 
 <sub>5 commits</sub>
 
-- **Past questions:** either/or questions split properly, missing MCQ options filled in and question text cleaned on 224 cards.
-- **Speed:** lighter question images.
+**Improved**
 
-### 9 November
+- Separated either/or questions and cleaned the text of 224 cards.
+- Reduced the size of question images.
+
+**Fixed**
+
+- Restored missing MCQ options.
+
+### 9 November: Chapter insights
 
 <sub>3 commits</sub>
 
-- **Insights:** a view of how each chapter is going.
-- **Name:** Trace, traced to your NCERT.
+**Added**
 
-### 8 November
+- Study insights for each chapter.
+
+**Improved**
+
+- Improved management pages on phones.
+
+### 8 November: New design and sign-in
 
 <sub>31 commits</sub>
 
-- **New design:** the dark look Trace still has today, with an introduction page.
-- **AI tutor:** answers appear as they are written, faster, with voice input, and lead with the notes.
-- **Past questions:** all 66 Chemistry papers checked, covering crops, marking schemes, text and chapters.
-- **Accounts:** sign in with Google, with access for invited testers.
-- **Site:** icons, sharing preview, sitemap and privacy page.
-- **Speed:** faster pages and quicker PDF loading.
-- **Behind the scenes:** hosting, access protection, management pages and code clean-up.
+**Added**
 
-### 7 November
+- The dark interface, with an introduction page.
+- Google sign-in for invited testers.
+- Voice input and streamed answers in the AI tutor.
+
+**Improved**
+
+- Verified all 66 Chemistry papers, including crops, marking schemes, text and chapters.
+- Faster chat, pages and PDF loading.
+
+**Engineering**
+
+- Site icons, sitemap, link previews and a privacy page.
+
+### 7 November: First complete notes
 
 <sub>3 commits</sub>
 
-- **Chemistry:** notes for every Class 12 unit, exact question crops and answers to past questions.
-- **Physics and Maths:** first notes and past-question work.
-- **Reader:** the book beside the notes, and a first practice view.
+**Added**
 
-### 5 November
+- Notes for every Class 12 Chemistry unit.
+- Chemistry past questions with exact images and answers.
+- First notes and past questions for Physics and Maths, and the first practice view.
+
+### 5 November: Project start
 
 <sub>3 commits</sub>
 
-- **Trace begins:** the project, its database and the first chapter reader.
-- **AI tutor:** the first answers, with questions sent to the right chapter.
+**Added**
+
+- The project repository, database and first chapter reader.
+- The first AI tutor answers, routed to the relevant chapter.
