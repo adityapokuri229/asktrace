@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
-  &nbsp;
   <a href="CHANGELOG.md"><img src="images/button-changelog.svg" alt="Changelog" height="46"></a>
+  &nbsp;
+  <a href="https://asktrace.app"><img src="images/button-try.svg" alt="Try Free" height="46"></a>
 </p>
 
 <br>
@@ -65,7 +65,7 @@ Maths exercises are split into question types. Physics diagrams sit next to thei
 
 <a href="CHANGELOG.md"><img src="images/timeline.svg" alt="667 commits in 53 days, from 5 November to 27 December 2026" width="100%"></a>
 
-Every day with a commit is written up in the **[changelog](CHANGELOG.md)**, including [how payments evolved](CHANGELOG.md#payments-at-a-glance) across three providers.
+Every day with a commit is written up in the **[changelog](CHANGELOG.md)**.
 
 <details>
 <summary><b>The hard part: turning CBSE papers into question cards</b></summary>

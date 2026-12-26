@@ -2,20 +2,6 @@
 
 All notable changes to [Trace](https://asktrace.app), newest first. This log covers the 667 commits made in the private code repository between 5 November and 27 December 2026. Related commits are described together.
 
-## Payments at a glance
-
-| Date | Change |
-|---|---|
-| [17 November](#17-november-plans-and-payments) | Free and paid plans launch. Dodo Payments is the first provider, replaced the same day by Razorpay. |
-| [18 November](#18-november-refer--earn-and-plan-upgrades) | Refer & Earn, and upgrades that charge only the difference. |
-| [20 November](#20-november-payments-move-to-cashfree) | Payments move from Razorpay to Cashfree. |
-| [21 November](#21-november-ncert-and-exemplar-questions) | Partner programme, and codes at checkout. |
-| [28 November](#28-november-free-trial) | Free trial of the full app. |
-| [29 November](#29-november-pricing-update) | The plan until the board exams is reduced from ₹199 to ₹169. |
-| [2 December](#2-december-payment-reliability-and-chemistry-notes) | Single-step payment records, exact refunds and protection from duplicate charges. |
-| [12 December](#12-december-class-11-launch) | Separate Class 11 plans. |
-| [13 December](#13-december-discount-codes-and-small-screens) | Discount codes. |
-
 ## December 2026
 
 251 commits
