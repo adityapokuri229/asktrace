@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>chem-display demo</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #17181c; background: #fff; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+textarea { box-sizing: border-box; width: 100%; height: 190px; padding: 12px; font: 13px/1.5 ui-monospace, monospace; border: 1px solid #c9cbd1; border-radius: 8px; }
+#out { margin-top: 28px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "katex": "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.mjs",
+  "katex/contrib/mhchem": "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/mhchem.mjs",
+  "smiles-drawer": "https://cdn.jsdelivr.net/npm/smiles-drawer@2.4.2/dist/smiles-drawer.min.mjs"
+} }
+</script>
+</head>
+<body>
+<main>
+<h1>chem-display</h1>
+<p>Edit the text. The result is below.</p>
+<textarea id="in" spellcheck="false" aria-label="Text to draw"></textarea>
+<div id="out"></div>
+</main>
+<script type="module">
+import { renderText, drawStructures, watchWide } from "./index.js";
+const box = document.getElementById("in"), out = document.getElementById("out");
+box.value = String.raw`## Branched formulas are drawn, not typed
+Propan-2-ol is $\ce{CH3CH(OH)CH3}$ and 2-methylpropan-2-ol is $\ce{(CH3)3COH}$.
+
+## Reactions
+$$\ce{CH3CH(OH)CH3 ->[H2SO4][heat] CH3CH=CH2 + H2O}$$
+{{smiles:c1ccccc1>Br2, FeBr3>Brc1ccccc1|Bromination of benzene}}
+
+## Molecules
+{{smiles:CC(=O)Oc1ccccc1C(=O)O|Aspirin}}
+
+## Tables keep formulas with a | inside
+| Cell | Potential |
+|---|---|
+| $\ce{Zn|Zn^2+||Cu^2+|Cu}$ | $E = +1.10$ V |
+
+## Long formulas scroll inside their own box
+$$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} \quad\Rightarrow\quad x_1 + x_2 = -\frac{b}{a}, \quad x_1 x_2 = \frac{c}{a}, \quad (x_1 - x_2)^2 = \frac{b^2 - 4ac}{a^2}$$`;
+const draw = () => { out.innerHTML = renderText(box.value); drawStructures(out); };
+box.addEventListener("input", draw);
+draw();
+watchWide(out);
+</script>
+</body>
+</html>

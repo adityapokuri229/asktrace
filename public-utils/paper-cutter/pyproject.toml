@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papercutter"
+version = "0.1.0"
+description = "Cut printed question papers (PDF) into one image per question."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["pymupdf>=1.24", "numpy", "scipy", "pillow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+papercutter = "papercutter.cli:main"
+
+[tool.setuptools]
+packages = ["papercutter"]

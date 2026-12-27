@@ -1,0 +1,5 @@
+{
+  "stopwords": ["the", "of", "a", "an", "is", "in", "and", "to", "for", "at", "with", "find", "which", "what", "show", "that", "on", "by", "are", "this", "it", "from", "as", "when", "or", "write", "explain", "state"],
+  "shapes": { "5": [["A", 3, 1], ["B", 2, 4]] },
+  "set_code": "\\bSet\\s+(\\w+)\\b"
+}

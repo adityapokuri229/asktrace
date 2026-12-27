@@ -1,0 +1,28 @@
+/* Set these on any parent to match your site. */
+:root { --cd-track: #d9dade; --cd-thumb: #7a7d86; --cd-line: #d9dade; }
+.cd-text > * + * { margin-top: .7em; }
+.cd-text p, .cd-text ul, .cd-text ol { margin-bottom: 0; }
+.cd-text p:first-child { margin-top: 0; }
+.cd-keep { white-space: nowrap; }
+.cd-line, .cd-display { display: block; padding: .25em 0; }
+.cd-text .katex-display { margin: 0; padding: .3em 0; }
+.cd-text .katex, .cd-text .katex-display, .cd-wide, .cd-table { overflow-x: hidden; }
+.cd-text .katex-display > .katex { overflow: visible; }
+.cd-text :not(.katex-display) > .katex { display: inline-block; max-width: 100%; overflow-y: hidden; vertical-align: middle; padding: .12em 0; }
+.cd-text .cd-structure .katex { overflow: visible; max-width: none; }
+.cd-table table { border-collapse: collapse; }
+.cd-table th, .cd-table td { border: 1px solid var(--cd-line); padding: .45em .8em; text-align: left; }
+.cd-structure { display: inline-flex; flex-direction: column; align-items: center; max-width: 100%; vertical-align: middle; }
+.cd-row { display: flex; align-items: center; gap: 10px; }
+.cd-structure.cd-wide { align-items: flex-start; }
+.cd-molecule { flex: none; }
+.cd-molecule svg { display: block; width: 240px; height: 170px; }
+.cd-molecule.cd-small svg { width: 170px; height: 130px; }
+.cd-arrow { flex: none; display: flex; flex-direction: column; align-items: center; }
+.cd-arrow > span:last-child { font-size: 1.7em; line-height: 1; }
+.cd-name { font-size: .85em; opacity: .75; }
+/* The bar is drawn here: phones hide the system one until you scroll, so nobody knows there is more to see. */
+.cd-scroll { overflow-x: auto !important; padding-bottom: 9px !important; overscroll-behavior-x: contain; }
+.cd-scroll::-webkit-scrollbar { height: 6px; }
+.cd-scroll::-webkit-scrollbar-track { background: var(--cd-track); border-radius: 6px; }
+.cd-scroll::-webkit-scrollbar-thumb { background: var(--cd-thumb); border-radius: 6px; }

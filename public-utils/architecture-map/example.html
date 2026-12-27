@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architecture map example</title>
+<style>html, body { height: 100%; margin: 0; }</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="architecture-map.js"></script>
+<script>
+// A made-up online bookshop.
+const config = {
+  title: "Bookshop",
+  hash: true, // keep the open tab in the address
+  layers: {
+    people: { label: "People", color: "#a2a5b0" },
+    app: { label: "App", color: "#4f7cff" },
+    data: { label: "Data", color: "#20b07a" },
+    outside: { label: "Outside", color: "#f08a3c" },
+  },
+  tabs: {
+    "Whole shop": {
+      nodes: [
+        { id: "reader", col: 0, row: 0, layer: "people", title: "Reader", detail: "phone or laptop" },
+        { id: "staff", col: 0, row: 1.4, layer: "people", title: "Staff", detail: "stock room" },
+        { id: "site", col: 1, row: 0, layer: "app", title: "Website", detail: "browse and buy" },
+        { id: "desk", col: 1, row: 1.4, layer: "app", title: "Staff desk", detail: "orders and stock" },
+        { id: "api", col: 2, row: 0.7, layer: "app", title: "API", detail: "one door to the data" },
+        { id: "db", col: 3, row: 0, layer: "data", title: "Database", detail: "books and orders" },
+        { id: "bank", col: 3, row: 1.4, layer: "outside", title: "Card payments", detail: "handled elsewhere" },
+      ],
+      edges: [
+        { from: "reader", to: "site" }, { from: "staff", to: "desk" }, { from: "site", to: "api" }, { from: "desk", to: "api" },
+        { from: "api", to: "db", label: "search" }, { from: "api", to: "bank", label: "pay" },
+      ],
+    },
+    "One order": {
+      nodes: [
+        { id: "cart", col: 0, row: 0, layer: "people", title: "Basket", detail: "reader presses Buy" },
+        { id: "hold", col: 1, row: 0, layer: "app", title: "Hold the books", detail: "for ten minutes" },
+        { id: "pay", col: 2, row: 0, layer: "outside", title: "Payment", detail: "" },
+        { id: "save", col: 3, row: 0, layer: "data", title: "Save the order", detail: "" },
+        { id: "pack", col: 4, row: 0, layer: "people", title: "Pack and post", detail: "same day" },
+      ],
+      edges: [
+        { from: "cart", to: "hold" }, { from: "hold", to: "pay" }, { from: "pay", to: "save", label: "paid" },
+        { from: "pay", to: "cart", label: "failed" }, { from: "save", to: "pack" },
+      ],
+    },
+  },
+  overview: {
+    title: "Show all",
+    rows: [{ title: "The shop", tabs: ["Whole shop"] }, { title: "Day to day", tabs: ["One order"], shift: 0.5 }],
+    links: [{ from: "Whole shop:bank", to: "One order:pay", label: "same service" }, { from: "Whole shop:desk", to: "One order:hold" }],
+  },
+};
+const host = document.getElementById("map");
+host.style.height = "100vh";
+ArchitectureMap.check(config).forEach((problem) => console.warn(problem));
+window.map = ArchitectureMap.create(host, config);
+</script>
+</body>
+</html>

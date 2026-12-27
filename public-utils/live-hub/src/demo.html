@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Live hub demo</title>
+<style>body { max-width: 560px; margin: 40px auto; padding: 0 20px; font: 16px/1.6 system-ui, sans-serif; } input, button { font: inherit; padding: 6px 10px; } li { margin: 4px 0; }</style>
+</head>
+<body>
+<h1>Live hub</h1>
+<p>You are <b id="me"></b>, <span id="state">joining</span>. Open this page in a second tab with <code>?user=ben</code>.</p>
+<form id="f"><input id="to" aria-label="To" value="all"> <input id="text" aria-label="Message" value="Hello"> <button>Send</button></form>
+<ul id="log"></ul>
+<script type="module">
+import { listen } from "/client.js";
+const $ = (id) => document.getElementById(id), user = new URLSearchParams(location.search).get("user") || "asha";
+$("me").textContent = user;
+listen({
+  url: `${location.origin.replace(/^http/, "ws")}/live`,
+  getTicket: () => fetch(`/demo/ticket?user=${encodeURIComponent(user)}`).then((r) => r.text()),
+  onState: (s) => ($("state").textContent = s),
+  onMessage: (m) => { const li = document.createElement("li"); li.textContent = m.text; $("log").prepend(li); },
+});
+$("f").onsubmit = (e) => {
+  e.preventDefault();
+  const to = $("to").value.trim();
+  fetch("/demo/send", { method: "POST", body: JSON.stringify({ to: to === "all" ? "all" : [to], message: { text: $("text").value } }) });
+};
+</script>
+</body>
+</html>

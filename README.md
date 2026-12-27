@@ -89,8 +89,14 @@ Trace has its own tool for this. It finds where each question starts and ends, c
 | **Paper processing** | Python, PyMuPDF, Tesseract |
 | **Payments** | Cashfree |
 
-The code and study content are in a private repository. This one is Trace's public page.
+The app's code and study content are in a private repository. This one is Trace's public page, plus the tools in [public-utils](public-utils).
 </details>
+
+<br>
+
+## Use our tools in your own project
+
+All of Trace's public components are in **[public-utils](public-utils)**, free to use: a chemistry and formula display, an architecture map, a live notification hub and an exam paper cutter.
 
 <br>
 
