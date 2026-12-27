@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="images/changelog-banner.svg" alt="Trace changelog. 670 commits, every one listed." width="100%">
+  <img src="images/changelog-banner.svg" alt="Trace changelog. 671 commits, every one listed." width="100%">
 </p>
 
 <p>
   <img src="images/tag-added.svg" alt="Added" height="24" align="top">&nbsp;88&nbsp;&nbsp;&nbsp;
   <img src="images/tag-payments.svg" alt="Plans and payments" height="24" align="top">&nbsp;91&nbsp;&nbsp;&nbsp;
-  <img src="images/tag-improved.svg" alt="Improved" height="24" align="top">&nbsp;177&nbsp;&nbsp;&nbsp;
+  <img src="images/tag-improved.svg" alt="Improved" height="24" align="top">&nbsp;178&nbsp;&nbsp;&nbsp;
   <img src="images/tag-fixed.svg" alt="Fixed" height="24" align="top">&nbsp;105&nbsp;&nbsp;&nbsp;
   <img src="images/tag-engineering.svg" alt="Engineering" height="24" align="top">&nbsp;209&nbsp;&nbsp;&nbsp;
 </p>
 
 ## December 2026
 
-<img src="images/month-2026-12.svg" alt="December 2026: 254 commits, shown by day" width="100%">
+<img src="images/month-2026-12.svg" alt="December 2026: 255 commits, shown by day" width="100%">
 
 
 ### 27 December
@@ -24,6 +24,7 @@
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
+- `14b8c39` **Landing page:** Lightened the top bar over the opening section, and updated the internal system diagram.
 - `1065014` **Landing page:** Introduced the Try Free button, demo zoom and a shorter opening, and corrected topic jumps and a figure.
 
 <img src="images/tag-fixed.svg" alt="Fixed" height="24">
