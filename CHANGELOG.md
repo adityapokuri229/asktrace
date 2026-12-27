@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="images/changelog-banner.svg" alt="Trace changelog. 668 commits, every one listed." width="100%">
+  <img src="images/changelog-banner.svg" alt="Trace changelog. 669 commits, every one listed." width="100%">
 </p>
 
 <p>
-  <img src="images/tag-added.svg" alt="Added" height="24" align="top">&nbsp;87&nbsp;&nbsp;&nbsp;
+  <img src="images/tag-added.svg" alt="Added" height="24" align="top">&nbsp;88&nbsp;&nbsp;&nbsp;
   <img src="images/tag-payments.svg" alt="Plans and payments" height="24" align="top">&nbsp;91&nbsp;&nbsp;&nbsp;
   <img src="images/tag-improved.svg" alt="Improved" height="24" align="top">&nbsp;177&nbsp;&nbsp;&nbsp;
   <img src="images/tag-fixed.svg" alt="Fixed" height="24" align="top">&nbsp;104&nbsp;&nbsp;&nbsp;
@@ -12,13 +12,14 @@
 
 ## December 2026
 
-<img src="images/month-2026-12.svg" alt="December 2026: 252 commits, shown by day" width="100%">
+<img src="images/month-2026-12.svg" alt="December 2026: 253 commits, shown by day" width="100%">
 
 
 ### 27 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
+- `e6e8cdc` **Landing page:** Added a menu on phones and a changelog link in the footer, and made the top bar readable as soon as the page scrolls.
 - `9bd3032` **Sharing:** Added a new link preview for the site, subjects and chapters.
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
