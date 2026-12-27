@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="images/changelog-banner.svg" alt="Trace changelog. 669 commits, every one listed." width="100%">
+  <img src="images/changelog-banner.svg" alt="Trace changelog. 670 commits, every one listed." width="100%">
 </p>
 
 <p>
   <img src="images/tag-added.svg" alt="Added" height="24" align="top">&nbsp;88&nbsp;&nbsp;&nbsp;
   <img src="images/tag-payments.svg" alt="Plans and payments" height="24" align="top">&nbsp;91&nbsp;&nbsp;&nbsp;
   <img src="images/tag-improved.svg" alt="Improved" height="24" align="top">&nbsp;177&nbsp;&nbsp;&nbsp;
-  <img src="images/tag-fixed.svg" alt="Fixed" height="24" align="top">&nbsp;104&nbsp;&nbsp;&nbsp;
+  <img src="images/tag-fixed.svg" alt="Fixed" height="24" align="top">&nbsp;105&nbsp;&nbsp;&nbsp;
   <img src="images/tag-engineering.svg" alt="Engineering" height="24" align="top">&nbsp;209&nbsp;&nbsp;&nbsp;
 </p>
 
 ## December 2026
 
-<img src="images/month-2026-12.svg" alt="December 2026: 253 commits, shown by day" width="100%">
+<img src="images/month-2026-12.svg" alt="December 2026: 254 commits, shown by day" width="100%">
 
 
 ### 27 December
@@ -28,6 +28,7 @@
 
 <img src="images/tag-fixed.svg" alt="Fixed" height="24">
 
+- `18ba35c` **Landing page:** A chapter chosen while the demo is still loading now opens.
 - `e16700a` **Formulas:** Made scroll bars clearly visible on long formulas in answers and notes, and restored cut-off formulas in the demo.
 
 ---
