@@ -2,8 +2,6 @@
   <img src="images/changelog-banner.svg" alt="Trace changelog. 668 commits, every one listed." width="100%">
 </p>
 
-Every change to **[Trace](https://asktrace.app)**, newest first. Each line is one commit from the private code repository, with its ID on the left.
-
 <p>
   <img src="images/tag-added.svg" alt="Added" height="24" align="top">&nbsp;87&nbsp;&nbsp;&nbsp;
   <img src="images/tag-payments.svg" alt="Plans and payments" height="24" align="top">&nbsp;91&nbsp;&nbsp;&nbsp;
@@ -12,18 +10,12 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
   <img src="images/tag-engineering.svg" alt="Engineering" height="24" align="top">&nbsp;209&nbsp;&nbsp;&nbsp;
 </p>
 
-**Jump to:** [December 2026](#december-2026) · [November 2026](#november-2026) · [About Trace](README.md)
-
-<br>
-
 ## December 2026
 
 <img src="images/month-2026-12.svg" alt="December 2026: 252 commits, shown by day" width="100%">
 
 
-### 27 December: Link previews and clearer formulas
-
-**Sunday** · 3 commits
+### 27 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -39,9 +31,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 26 December: Faster releases
-
-**Saturday** · 5 commits
+### 26 December
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -56,9 +46,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 25 December: New landing page
-
-**Friday** · 1 commit
+### 25 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -66,9 +54,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 24 December: Question bank completeness
-
-**Thursday** · 1 commit
+### 24 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -76,9 +62,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 20 December: Notes and saving
-
-**Sunday** · 4 commits
+### 20 December
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -95,9 +79,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 19 December: Reader zoom
-
-**Saturday** · 3 commits
+### 19 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -110,9 +92,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 15 December: Account and reporting tools
-
-**Tuesday** · 19 commits
+### 15 December
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -144,9 +124,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 14 December: Payment confirmation and terms
-
-**Monday** · 4 commits
+### 14 December
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -163,9 +141,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 13 December: Discount codes and small screens
-
-**Sunday** · 18 commits
+### 13 December
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -199,9 +175,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 12 December: Class 11 launch
-
-**Saturday** · 41 commits
+### 12 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -261,9 +235,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 11 December: Class 11 preparation
-
-**Friday** · 27 commits
+### 11 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -306,9 +278,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 10 December: Class 11 notes
-
-**Thursday** · 23 commits
+### 10 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -347,9 +317,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 9 December: Teacher Connect redesign
-
-**Wednesday** · 44 commits
+### 9 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -412,9 +380,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 8 December: Teacher Connect
-
-**Tuesday** · 21 commits
+### 8 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -451,9 +417,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 7 December: Reading position across devices
-
-**Monday** · 3 commits
+### 7 December
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -466,9 +430,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 6 December: Sign-up and contents
-
-**Sunday** · 3 commits
+### 6 December
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -481,9 +443,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 3 December: Mobile refinements
-
-**Thursday** · 5 commits
+### 3 December
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -501,9 +461,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 2 December: Payment reliability and chemistry notes
-
-**Wednesday** · 21 commits
+### 2 December
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -540,9 +498,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 1 December: Statistics and formulas
-
-**Tuesday** · 6 commits
+### 1 December
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -561,16 +517,12 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-<br>
-
 ## November 2026
 
 <img src="images/month-2026-11.svg" alt="November 2026: 416 commits, shown by day" width="100%">
 
 
-### 30 November: Past-question quality
-
-**Monday** · 14 commits
+### 30 November
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -597,9 +549,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 29 November: Pricing update
-
-**Sunday** · 16 commits
+### 29 November
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -628,9 +578,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 28 November: Free trial
-
-**Saturday** · 23 commits
+### 28 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -672,9 +620,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 27 November: Reader performance
-
-**Friday** · 4 commits
+### 27 November
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -688,9 +634,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 26 November: Hosting region
-
-**Thursday** · 2 commits
+### 26 November
 
 <img src="images/tag-engineering.svg" alt="Engineering" height="24">
 
@@ -699,9 +643,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 25 November: Account handling
-
-**Wednesday** · 5 commits
+### 25 November
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -722,9 +664,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 24 November: Public chapter pages
-
-**Tuesday** · 13 commits
+### 24 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -753,9 +693,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 23 November: Feedback
-
-**Monday** · 10 commits
+### 23 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -781,9 +719,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 22 November: Questions tab refinements
-
-**Sunday** · 16 commits
+### 22 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -815,9 +751,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 21 November: NCERT and Exemplar questions
-
-**Saturday** · 38 commits
+### 21 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -874,9 +808,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 20 November: Payments move to Cashfree
-
-**Friday** · 16 commits
+### 20 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -908,9 +840,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 19 November: English questions and payment receipt
-
-**Thursday** · 13 commits
+### 19 November
 
 <img src="images/tag-payments.svg" alt="Plans and payments" height="24">
 
@@ -939,9 +869,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 18 November: Refer & Earn and plan upgrades
-
-**Wednesday** · 29 commits
+### 18 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -989,9 +917,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 17 November: Plans and payments
-
-**Tuesday** · 61 commits
+### 17 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1071,9 +997,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 16 November: Tests and annotations
-
-**Monday** · 8 commits
+### 16 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1097,9 +1021,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 15 November: Limited testing
-
-**Sunday** · 3 commits
+### 15 November
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -1115,9 +1037,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 13 November: Past questions in every subject
-
-**Friday** · 58 commits
+### 13 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1191,9 +1111,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 12 November: All four subjects and asktrace.app
-
-**Thursday** · 31 commits
+### 12 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1240,9 +1158,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 11 November: Chemistry corrections
-
-**Wednesday** · 11 commits
+### 11 November
 
 <img src="images/tag-fixed.svg" alt="Fixed" height="24">
 
@@ -1260,9 +1176,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 10 November: Question clean-up
-
-**Tuesday** · 5 commits
+### 10 November
 
 <img src="images/tag-improved.svg" alt="Improved" height="24">
 
@@ -1277,9 +1191,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 9 November: Chapter insights
-
-**Monday** · 3 commits
+### 9 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1295,9 +1207,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 8 November: New design and sign-in
-
-**Sunday** · 31 commits
+### 8 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1344,9 +1254,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 7 November: First complete notes
-
-**Saturday** · 3 commits
+### 7 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
@@ -1356,9 +1264,7 @@ Every change to **[Trace](https://asktrace.app)**, newest first. Each line is on
 
 ---
 
-### 5 November: Project start
-
-**Thursday** · 3 commits
+### 5 November
 
 <img src="images/tag-added.svg" alt="Added" height="24">
 
