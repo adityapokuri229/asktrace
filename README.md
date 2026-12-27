@@ -63,7 +63,7 @@ Maths exercises are split into question types. Physics diagrams sit next to thei
 
 ## Built in 53 days
 
-<a href="CHANGELOG.md"><img src="images/timeline.svg" alt="667 commits in 53 days, from 5 November to 27 December 2026" width="100%"></a>
+<a href="CHANGELOG.md"><img src="images/timeline.svg" alt="668 commits in 53 days, from 5 November to 27 December 2026" width="100%"></a>
 
 Every day with a commit is written up in the **[changelog](CHANGELOG.md)**.
 
