@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/changelog-banner.svg" alt="Trace changelog. 671 commits, every one listed." width="100%">
+  <img src="images/changelog-banner.svg" alt="Trace changelog. 672 commits, every one listed." width="100%">
 </p>
 
 <p>
@@ -7,13 +7,21 @@
   <img src="images/tag-payments.svg" alt="Plans and payments" height="24" align="top">&nbsp;91&nbsp;&nbsp;&nbsp;
   <img src="images/tag-improved.svg" alt="Improved" height="24" align="top">&nbsp;178&nbsp;&nbsp;&nbsp;
   <img src="images/tag-fixed.svg" alt="Fixed" height="24" align="top">&nbsp;105&nbsp;&nbsp;&nbsp;
-  <img src="images/tag-engineering.svg" alt="Engineering" height="24" align="top">&nbsp;209&nbsp;&nbsp;&nbsp;
+  <img src="images/tag-engineering.svg" alt="Engineering" height="24" align="top">&nbsp;210&nbsp;&nbsp;&nbsp;
 </p>
 
 ## December 2026
 
-<img src="images/month-2026-12.svg" alt="December 2026: 255 commits, shown by day" width="100%">
+<img src="images/month-2026-12.svg" alt="December 2026: 256 commits, shown by day" width="100%">
 
+
+### 29 December
+
+<img src="images/tag-engineering.svg" alt="Engineering" height="24">
+
+- `c0ec41d` **Reporting:** Extended the internal reporting tools.
+
+---
 
 ### 27 December
 
